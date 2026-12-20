@@ -1,0 +1,47 @@
+.header1 {
+  width: 100%;
+}
+
+.header1-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(to right, #c62828, #e11d48);
+  padding: 28px 32px;
+  border-radius: 20px;
+  color: white;
+  margin-bottom: 40px;
+}
+
+.header1-das {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.header1-das h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.header1-das p {
+  margin: 6px 0 0 0;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.header1-right {
+  display: flex;
+  align-items: center;
+}
+
+.header1-date-badge {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 10px 16px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+}

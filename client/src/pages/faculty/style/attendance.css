@@ -1,0 +1,80 @@
+.fac-attendance {    
+  /* min-height: 100vh; */
+  margin: 20px;
+}
+
+/* FILTER CARD */
+.fac-filter-card {
+  background: #ffffff;
+  padding: 24px 28px;   /* add proper padding */
+  border-radius: 18px;
+  border: 1px solid #f1f5f9;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+  margin-bottom: 24px;  /* remove negative margin */
+}
+
+.fac-form-group button {
+  padding: 12px 20px;
+  background-color: #C62828;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+.fac-form-group button:hover {
+  background-color: #B71C1C;
+  scale:1.01;
+}
+
+/* GRID */
+.fac-filter-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  align-items: end; /* align inputs evenly */
+}
+
+.get-attendace-tr td{
+  padding-left: 35px;
+}
+
+/* FORM GROUP */
+.fac-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.fac-form-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #475569;
+}
+
+/* INPUT & SELECT */
+.fac-form-group input,
+.fac-form-group select {
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  font-size: 14px;
+  background: #ffffff;
+  transition: all 0.2s ease;
+  outline: none;
+  height: 42px; /* uniform height */
+}
+
+.fac-form-group input:focus,
+.fac-form-group select:focus {
+  border-color: #C62828;
+  box-shadow: 0 0 0 3px rgba(198, 40, 40, 0.1);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .fac-filter-grid {
+    grid-template-columns: 1fr;
+  }
+}

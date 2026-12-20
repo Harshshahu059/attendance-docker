@@ -1,0 +1,105 @@
+/* ============================= */
+/* ROOT */
+/* ============================= */
+
+.faculty-dashboard {
+  padding: 18px;
+  width: 100%;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+.faculty-dashboard-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(to right, #c62828, #e11d48);
+  padding: 18px 24px;
+  border-radius: 20px;
+  color: white;
+  margin-bottom: 40px;
+}
+
+.dashboard-date-badge {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 8px 14px;
+  border-radius: 12px;
+}
+.Atten-das {
+  font-size: 28px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* ============================= */
+/* HEADER */
+/* ============================= */
+
+.faculty-das-header {
+  margin-bottom: 28px;
+}
+
+.faculty-das-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.faculty-das-top h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+}
+
+.faculty-das-date-badge {
+  font-size: 13px;
+  padding: 6px 14px;
+  background: #ffffff;
+  border-radius: 30px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  font-weight: 500;
+  color: #475569;
+}
+
+/* ============================= */
+/* CARD GRID */
+/* ============================= */
+
+.faculty-das-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+  margin-bottom: 34px;
+}
+
+/* ============================= */
+/* CHART GRID */
+/* ============================= */
+
+.faculty-das-chart-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 26px;
+}
+
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+
+@media (max-width: 992px) {
+  .faculty-das-chart-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .faculty-das-dashboard {
+    padding: 18px;
+  }
+
+  .faculty-das-center-text h2 {
+    font-size: 24px;
+  }
+}

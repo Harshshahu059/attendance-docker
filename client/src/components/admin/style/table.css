@@ -1,0 +1,284 @@
+/* ============================= */
+/* TABLE CARD CONTAINER */
+/* ============================= */
+.table-title {
+  margin-bottom: 16px;
+  margin-left: 10px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.table-no-data {
+  padding: 40px;
+  text-align: center;
+  color: #6b7280;
+  font-size: 16px;
+  font-weight: 500;
+}
+.table-card , .faculty-table-card{
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 28px;
+  margin: 18px;
+  border: 1px solid #eef2f7;
+
+  box-shadow:
+    0 10px 35px rgba(15, 23, 42, 0.06),
+    0 2px 8px rgba(15, 23, 42, 0.04);
+
+  overflow: hidden;
+}
+.faculty-table-card{
+  margin: 0px;
+}
+
+.table-wrapper {
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+/* ============================= */
+/* TABLE */
+/* ============================= */
+
+.mod-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  background: #ffffff;
+}
+
+/* ============================= */
+/* TABLE HEADER */
+/* ============================= */
+
+.mod-table thead {
+  background: linear-gradient(to right, #f8fafc, #f1f5f9);
+}
+
+.mod-table th {
+  text-align: left;
+  padding: 16px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* ============================= */
+/* TABLE BODY */
+/* ============================= */
+
+.mod-table td {
+  padding: 16px 18px;
+  border-bottom: 1px solid #f1f5f9;
+  color: #0f172a;
+  font-weight: 500;
+}
+
+.mod-table tbody tr {
+  transition: all 0.25s ease;
+}
+
+.mod-table tbody tr:hover {
+  background: #f9fafb;
+  transform: scale(1.002);
+}
+
+/* ============================= */
+/* STATUS BADGES */
+/* ============================= */
+
+.badge {
+  padding: 6px 12px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.badge.active {
+  background: rgba(22, 163, 74, 0.12);
+  color: #15803d;
+}
+
+.badge.inactive {
+  background: rgba(220, 38, 38, 0.12);
+  color: #b91c1c;
+}
+
+/* ============================= */
+/* ACTION BUTTONS */
+/* ============================= */
+
+.action-btn {
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  padding: 7px 14px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-right: 8px;
+  cursor: pointer;
+  color: #334155;
+  transition: all 0.2s ease;
+}
+
+.action-btn:hover {
+  background: #e2e8f0;
+  transform: translateY(-1px);
+}
+
+/* danger button */
+
+.action-btn.danger {
+  background: rgba(220, 38, 38, 0.08);
+  color: #b91c1c;
+  border: 1px solid rgba(220, 38, 38, 0.15);
+}
+
+.action-btn.danger:hover {
+  background: #b91c1c;
+  color: #ffffff;
+  border-color: #b91c1c;
+}
+
+/* ============================= */
+/* MODAL */
+/* ============================= */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.45);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: #ffffff;
+  padding: 26px;
+  border-radius: 16px;
+  width: 340px;
+  text-align: center;
+
+  box-shadow:
+    0 20px 60px rgba(15, 23, 42, 0.25);
+
+  animation: fadeIn 0.25s ease;
+}
+
+.modal-actions {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+/* confirm button */
+
+.yes-btn {
+  padding: 8px 18px;
+  background: #16a34a;
+  border: none;
+  border-radius: 8px;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.yes-btn:hover {
+  background: #15803d;
+  transform: translateY(-2px);
+}
+
+/* cancel button */
+
+.cancel-btn {
+  padding: 8px 18px;
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.cancel-btn:hover {
+  background: #e2e8f0;
+}
+
+/* ============================= */
+/* ANIMATION */
+/* ============================= */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ============================= */
+/* PAGINATION */
+/* ============================= */
+
+.pagination {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 22px;
+  flex-wrap: wrap;
+}
+
+.page-btn {
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #334155;
+  transition: all 0.2s ease;
+}
+
+.page-btn:hover:not(:disabled) {
+  background: #e2e8f0;
+  transform: translateY(-1px);
+}
+
+.page-btn.active {
+  background: #b91c1c;
+  color: #ffffff;
+  border-color: #7f1d1d;
+}
+
+.page-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+
+@media (max-width: 768px) {
+  .mod-table th,
+  .mod-table td {
+    padding: 12px;
+  }
+
+  .table-card {
+    padding: 20px;
+  }
+}

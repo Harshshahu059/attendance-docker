@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /faculty
+Disallow: /student
+
+Sitemap: https://presentra.harshshahu.in/sitemap.xml

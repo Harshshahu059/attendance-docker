@@ -1,0 +1,159 @@
+.admin-table-container {
+  width: 100%;
+
+}
+
+.admin-table-card {
+  background: #ffffff;
+  padding: 28px;
+  margin: 18px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.admin-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.table-loading {
+  padding: 20px;
+  text-align: center;
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* TABLE */
+
+.admin-modern-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: "Inter", sans-serif;
+  min-width: 700px;
+}
+
+/* HEADER */
+
+.admin-modern-table thead {
+  background: #f8fafc;
+}
+
+.admin-modern-table th {
+  text-align: left;
+  padding: 16px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* BODY */
+
+.admin-modern-table td {
+  padding: 14px 18px;
+  font-size: 14px;
+  color: #475569;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.admin-modern-table tbody tr {
+  transition: all .2s ease;
+}
+
+.admin-modern-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+/* ACTION BUTTONS */
+
+.admin-action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.admin-edit-btn,
+.admin-delete-btn {
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all .2s ease;
+}
+
+.admin-edit-btn {
+  background: #ecfdf5;
+  color: #16a34a;
+}
+
+.admin-edit-btn:hover {
+  background: #16a34a;
+  color: white;
+}
+
+.admin-delete-btn {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.admin-delete-btn:hover {
+  background: #dc2626;
+  color: white;
+}
+
+.admin-approve-btn {
+  background: linear-gradient(145deg, #28a745, #218838);
+  /* Gradient background */
+  color: white;
+  border: none;
+  padding: 8px 10px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 8px;
+  /* Rounded corners */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  /* Smooth transition for hover effects */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  /* Subtle shadow */
+}
+
+.admin-approve-btn:hover {
+  background: linear-gradient(145deg, #218838, #28a745);
+  /* Reverse gradient on hover */
+  transform: translateY(-2px);
+  /* Slight lift effect */
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+  /* Slightly stronger shadow on hover */
+}
+
+.admin-approve-btn:active {
+  background: #1e7e34;
+  /* Darker green when button is clicked */
+  transform: translateY(2px);
+  /* Button presses down */
+  box-shadow: none;
+  /* Remove shadow when clicked */
+}
+
+.admin-approve-btn:focus {
+  outline: none;
+  /* Removes default focus outline */
+  box-shadow: 0 0 0 3px rgba(72, 155, 72, 0.6);
+  /* Focus outline with shadow */
+}
+
+/* MOBILE */
+
+@media (max-width:768px) {
+
+  .admin-modern-table th,
+  .admin-modern-table td {
+    padding: 12px;
+    font-size: 13px;
+  }
+
+}

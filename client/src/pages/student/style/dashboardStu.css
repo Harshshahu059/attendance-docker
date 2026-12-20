@@ -1,0 +1,406 @@
+/* ---------- ROOT DASHBOARD ---------- */
+
+.dashboard {
+  padding: 18px;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 100vh;
+  font-family: "Inter", sans-serif;
+}
+
+/* ---------- CARD GRID ---------- */
+
+.student-card {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  margin-top: 28px;
+}
+
+/* ---------- HEADER ---------- */
+
+.dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2e8f0;
+  background-color: #ff2626;
+  padding: 20px;
+  border-radius: 25px;
+}
+
+/* ---------- LEFT SECTION ---------- */
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+/* ---------- AVATAR ---------- */
+
+.student-avatar {
+  width: 52px;
+  height: 52px;
+  background: linear-gradient(145deg, #f1f5f9, #e2e8f0);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #64748b;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+/* ---------- TEXT BLOCK ---------- */
+
+.student-info {
+  display: flex;
+  flex-direction: column;
+  margin-top: 10px;
+}
+
+.student-info h1 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: -0.3px;
+  margin: 0;
+}
+
+.student-info p {
+  font-size: 14px;
+  font-weight: 500;
+  color: #64748b;
+  margin-top: 6px;
+}
+
+/* ---------- STATUS BADGE ---------- */
+
+.header-status {
+  display: block;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px;
+  background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+  color: #166534;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 9999px;
+  border: 1px solid #bbf7d0;
+  box-shadow: 0 3px 10px rgba(34, 197, 94, 0.15);
+  transition: 0.2s ease;
+}
+
+.status-badge:hover {
+  transform: translateY(-1px);
+}
+
+/* ---------- STATUS DOT ---------- */
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  background: #22c55e;
+  border-radius: 50%;
+  animation: pulse 1.6s infinite ease-in-out;
+}
+
+/* =========================
+   ATTENDANCE HISTORY
+========================= */
+/* ================= HISTORY WRAPPER ================= */
+
+.stu-history {
+  margin-top: 24px;
+  padding: 28px;
+  border-radius: 28px;
+  background: linear-gradient(145deg, #ffffff, #f8fafc);
+  border: 1px solid #eef2f7;
+  box-shadow: 0 10px 40px rgba(15, 23, 42, 0.06);
+  position: relative;
+  overflow: hidden;
+}
+
+/* .stu-history::before {
+  content: "";
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 160px;
+  height: 160px;
+  background: radial-gradient(circle, rgba(225,29,72,0.08), transparent 70%);
+  border-radius: 50%;
+} */
+
+/* ================= HEADER ================= */
+
+.stu-history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.stu-history-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: -0.3px;
+}
+
+.stu-history-title svg {
+  color: #e11d48;
+}
+
+.stu-view-btn {
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid #f1f5f9;
+  background: #ffffff;
+  color: #e11d48;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.stu-view-btn:hover {
+  background: #e11d48;
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(225, 29, 72, 0.25);
+  transform: translateY(-2px);
+}
+
+/* ================= GRID ================= */
+
+.stu-history-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+/* ================= CARD ================= */
+
+.stu-history-card {
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 22px;
+  border: 1px solid #f1f5f9;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.35s cubic-bezier(.4,0,.2,1);
+  backdrop-filter: blur(6px);
+}
+
+.stu-history-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, transparent, rgba(225,29,72,0.04), transparent);
+  opacity: 0;
+  transition: 0.4s ease;
+}
+
+.stu-history-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  border-color: #ffe4e6;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+}
+
+.stu-history-card:hover::after {
+  opacity: 1;
+}
+
+/* ================= TOP ROW ================= */
+
+.stu-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.stu-card-icon {
+  padding: 12px;
+  border-radius: 14px;
+  background: #f8fafc;
+  color: #64748b;
+  transition: all 0.3s ease;
+}
+
+.stu-history-card:hover .stu-card-icon {
+  background: #e11d48;
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(225,29,72,0.3);
+  transform: rotate(-1deg) scale(1.1);
+}
+
+/* ================= BADGES ================= */
+
+.stu-badge {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  backdrop-filter: blur(4px);
+  transition: 0.3s ease;
+}
+
+.stu-present {
+  background: rgba(34,197,94,0.12);
+  color: #15803d;
+  border: 1px solid rgba(34,197,94,0.25);
+}
+
+.stu-absent {
+  background: rgba(245,158,11,0.12);
+  color: #b45309;
+  border: 1px solid rgba(245,158,11,0.25);
+}
+
+.stu-history-card:hover .stu-badge {
+  transform: scale(1.08);
+}
+
+/* ================= TEXT ================= */
+
+.stu-subject {
+  font-weight: 700;
+  font-size: 16px;
+  color: #0f172a;
+  margin-bottom: 6px;
+  letter-spacing: -0.2px;
+}
+
+.stu-faculty {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 16px;
+}
+
+/* ================= FOOTER ================= */
+
+.stu-card-footer {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #94a3b8;
+  padding-top: 10px;
+  border-top: 1px dashed #f1f5f9;
+}
+
+.stu-card-footer svg {
+  opacity: 0.7;
+}
+
+/* =========================
+   SCHEDULE BANNER
+========================= */
+
+.stu-banner {
+  margin-top: 20px;
+  background: linear-gradient(135deg, #ffe4e6, #fecdd3);
+  border: 1px solid #fecdd3;
+  padding: 26px 32px;
+  border-radius: 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stu-banner-left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.stu-banner-icon {
+  background: #e11d48;
+  color: white;
+  padding: 14px;
+  border-radius: 20px;
+  box-shadow: 0 6px 16px rgba(225, 29, 72, 0.3);
+}
+
+.stu-banner-title {
+  font-weight: 700;
+  font-size: 16px;
+  color: #881337;
+}
+
+.stu-banner-sub {
+  font-size: 14px;
+  color: #9f1239;
+  margin-top: 4px;
+}
+
+.stu-banner-btn {
+  padding: 10px 22px;
+  background: white;
+  color: #e11d48;
+  font-weight: 700;
+  border-radius: 14px;
+  border: 1px solid #fecdd3;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.stu-banner-btn:hover {
+  background: #ffe4e6;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .stu-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .stu-banner-action {
+    width: 100%;
+  }
+
+  .stu-banner-btn {
+    width: 100%;
+  }
+}
+
+
+/* ---------- PULSE ANIMATION ---------- */
+
+@keyframes pulse {
+  0% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(1.2); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+@media (max-width: 768px) {
+  .dashboard {
+    padding: 24px;
+  }
+
+  .dashboard-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .header-status {
+    display: none;
+  }
+}

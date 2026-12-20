@@ -1,0 +1,255 @@
+:root {
+  --primary: #e11d48;
+  --bg: #f8fafc;
+  --text-dark: #0f172a;
+  --text-light: #64748b;
+  --slide: 0%;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+}
+
+.auth-container {
+  min-height: 100vh;
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  position: relative;
+  overflow: hidden;
+}
+
+.auth-container::before {
+  content: "";
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(225,29,72,0.12), transparent 70%);
+  top: -150px;
+  right: -150px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 440px;
+  background: #fff;
+  padding: 36px;
+  border-radius: 20px;
+  box-shadow:
+    0 4px 12px rgba(0,0,0,0.04),
+    0 20px 40px rgba(0,0,0,0.06);
+  position: relative;
+  z-index: 1;
+  transition: 0.3s ease;
+}
+
+.auth-card:hover {
+  transform: translateY(-4px);
+}
+
+.auth-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.auth-logo-box {
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  width: 45px;
+  height: 45px;
+  background: linear-gradient(135deg, #c62828, #e11d48);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 18px auto;
+  box-shadow: 0 8px 18px rgba(198, 40, 40, 0.25);
+}
+
+.auth-logo-box span {
+  color: #fff;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.auth-header h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 6px;
+}
+
+.auth-header p {
+  font-size: 14px;
+  color: var(--text-light);
+}
+
+/* Role selector */
+.role-selector {
+  position: relative;
+  display: flex;
+  background: #f1f5f9;
+  padding: 6px;
+  border-radius: 14px;
+  margin-bottom: 28px;
+}
+
+.role-selector::before {
+  content: "";
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  width: calc(33.33% - 4px);
+  height: calc(100% - 12px);
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.05);
+  transform: translateX(var(--slide));
+  transition: 0.35s ease;
+}
+
+.role-btn {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  font-weight: 600;
+  color: #64748b;
+  cursor: pointer;
+  position: relative;
+  z-index: 2;
+}
+
+.role-btn.active {
+  color: var(--primary);
+}
+
+/* ===== FIXED INPUT SYSTEM ===== */
+
+/* ===== OUTLINED CUT BORDER STYLE ===== */
+
+.form-field {
+  margin-bottom: 26px;
+}
+
+.outlined-input {
+  position: relative;
+}
+
+.outlined-input input {
+  width: 100%;
+  height: 50px;
+  padding: 18px 16px;
+  font-size: 15px;
+  font-weight: 500;
+  border: 1.8px solid #e2e8f0;
+  border-radius: 14px;
+  background: #f8fafc;
+  outline: none;
+  transition: all 0.25s ease;
+  box-sizing: border-box;
+}
+
+/* Focus */
+.outlined-input input:focus {
+  border-color: var(--primary);
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(225,29,72,0.12);
+}
+
+/* Label (cuts border) */
+.outlined-input label {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: var(--bg);
+  padding: 0 8px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-light);
+  pointer-events: none;
+  transition: all 0.2s ease;
+}
+
+/* Move label up on focus or value */
+.outlined-input input:focus + label,
+.outlined-input input:not(:placeholder-shown) + label {
+  top: 0;
+  transform: translateY(-50%);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+/* Eye button alignment */
+.eye-btn {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #64748b;
+}
+
+/* Error */
+.error-text {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--primary);
+  margin-top: 8px;
+  display: block;
+}
+
+/* Options */
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 26px;
+}
+
+.form-options p {
+  color: var(--primary);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* Button */
+.submit-btn {
+  width: 100%;
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.submit-btn:hover {
+  background: #be123c;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(225,29,72,0.3);
+}
+
+.submit-btn.success {
+  background: #16a34a;
+}
+
+.footer-text {
+  margin-top: 24px;
+  text-align: center;
+  font-size: 12px;
+  color: #94a3b8;
+}

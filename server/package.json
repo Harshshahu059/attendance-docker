@@ -1,0 +1,37 @@
+{
+  "name": "attendancebe",
+  "version": "1.0.0",
+  "description": "backend of attendance application",
+  "homepage": "https://github.com/Harshshahu059/AttendanceBE#readme",
+  "bugs": {
+    "url": "https://github.com/Harshshahu059/AttendanceBE/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Harshshahu059/AttendanceBE.git"
+  },
+  "license": "ISC",
+  "author": "Harsh shahu",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "server": "node ./src/index.js",
+    "start": "nodemon ./src/index.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cloudinary": "^2.9.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.2.1",
+    "mongoose-aggregate-paginate-v2": "^1.1.4",
+    "multer": "^2.0.2",
+    "nodemon": "^3.1.11",
+    "resend": "^6.12.2",
+    "socket.io": "^4.8.3"
+  }
+}
