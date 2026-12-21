@@ -5,7 +5,7 @@ import { server } from "./socket.js"
 ConnectionDB()
     .then(() => {
         console.log("database connected")
-        server.listen(process.env.PORT || 4000, "0,0,0,0" ,() => {
+        server.listen(process.env.PORT || 4000, "0.0.0.0" ,() => {
             console.log("Server is active")
         })
     })
